@@ -40,3 +40,7 @@ Run `..\Godot_v4.7.2-stable_win64_console.exe -- --compare` in PowerShell. This 
 ![Pulse Mill side by side](media/rotor.png)
 
 To recreate the media, create the cache and media folders if missing. From the project root run Godot with `--script capture.gd`, then run `./encode.ps1` with FFmpeg on PATH. The capture writes 720 PNG frames into cache. Encoding replaces the comparison images and MP4.
+
+## City experiment
+
+[Harbor Grid report and screenshots](city/README.md) compare 100 buildings using prebuilt Blender GLBs, prebuilt Forma GLBs and first-launch generation. The report includes full Windows ZIP sizes and memory measurements.

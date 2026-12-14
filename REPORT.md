@@ -51,3 +51,7 @@ The paired models have matching bounding dimensions and hole layouts. Both inclu
 - These results cover two simple assets on one machine. They do not measure authoring speed, memory usage, isolated GPU time or complex textured scenes.
 
 [Reproduction instructions](README.md#repeat-the-comparison)
+
+## Follow-up with matched vertex attributes
+
+[Harbor Grid](city/README.md) tests 24 building designs across 100 placements with UVs disabled for both exporters. The raw model saving fell to 1.15%, and Blender produced the smallest complete ZIP.

@@ -1,0 +1,159 @@
+{
+  "Blender": {
+    "runs": [
+      {
+        "wall_ms": 4262.379200001305,
+        "peak_ram": 156504064,
+        "build_ms": 63.037,
+        "draws": 1309.03166666667,
+        "fps": 247.839152390099,
+        "gpu": "Quadro K620",
+        "load_ms": 18.014,
+        "p95_ms": 4.792,
+        "primitives": 94977.64,
+        "vram": 13646487
+      },
+      {
+        "wall_ms": 4190.629700002319,
+        "peak_ram": 155959296,
+        "build_ms": 62.929,
+        "draws": 1309.03166666667,
+        "fps": 248.617170579141,
+        "gpu": "Quadro K620",
+        "load_ms": 19.176,
+        "p95_ms": 4.766,
+        "primitives": 94977.64,
+        "vram": 13646487
+      },
+      {
+        "wall_ms": 4260.437799995998,
+        "peak_ram": 156065792,
+        "build_ms": 63.445,
+        "draws": 1309.03166666667,
+        "fps": 247.638253341362,
+        "gpu": "Quadro K620",
+        "load_ms": 19.463,
+        "p95_ms": 4.768,
+        "primitives": 94977.64,
+        "vram": 13646487
+      }
+    ],
+    "glb_bytes": 529132,
+    "payload_bytes": 529132,
+    "pck_bytes": 6080,
+    "exe_bytes": 109268480,
+    "zip_bytes": 38179236,
+    "installed_bytes": 109804464,
+    "triangles": 14478
+  },
+  "Forma": {
+    "runs": [
+      {
+        "wall_ms": 4164.927199999511,
+        "peak_ram": 156057600,
+        "build_ms": 64.294,
+        "draws": 1309.03166666667,
+        "fps": 248.919688551686,
+        "gpu": "Quadro K620",
+        "load_ms": 19.058,
+        "p95_ms": 4.728,
+        "primitives": 94142.88,
+        "vram": 13643787
+      },
+      {
+        "wall_ms": 4188.601699999708,
+        "peak_ram": 156364800,
+        "build_ms": 63.226,
+        "draws": 1309.03166666667,
+        "fps": 248.950879501965,
+        "gpu": "Quadro K620",
+        "load_ms": 19.128,
+        "p95_ms": 4.726,
+        "primitives": 94142.88,
+        "vram": 13643787
+      },
+      {
+        "wall_ms": 4172.371600005135,
+        "peak_ram": 156897280,
+        "build_ms": 63.333,
+        "draws": 1309.03166666667,
+        "fps": 247.901513686643,
+        "gpu": "Quadro K620",
+        "load_ms": 20.393,
+        "p95_ms": 4.741,
+        "primitives": 94142.88,
+        "vram": 13643787
+      }
+    ],
+    "glb_bytes": 523068,
+    "payload_bytes": 523068,
+    "pck_bytes": 6080,
+    "exe_bytes": 109268480,
+    "zip_bytes": 38211114,
+    "installed_bytes": 109798400,
+    "triangles": 14328
+  },
+  "Procedural": {
+    "runs": [
+      {
+        "wall_ms": 4177.883100004692,
+        "peak_ram": 156315648,
+        "build_ms": 64.097,
+        "draws": 1309.03166666667,
+        "fps": 249.659838470085,
+        "gpu": "Quadro K620",
+        "load_ms": 19.251,
+        "p95_ms": 4.759,
+        "primitives": 94142.88,
+        "vram": 13643787
+      },
+      {
+        "wall_ms": 4172.598000004655,
+        "peak_ram": 156217344,
+        "build_ms": 61.465,
+        "draws": 1309.03166666667,
+        "fps": 248.128285632049,
+        "gpu": "Quadro K620",
+        "load_ms": 18.305,
+        "p95_ms": 4.742,
+        "primitives": 94142.88,
+        "vram": 13643787
+      },
+      {
+        "wall_ms": 4182.379099998798,
+        "peak_ram": 156078080,
+        "build_ms": 66.556,
+        "draws": 1309.03166666667,
+        "fps": 249.549251664182,
+        "gpu": "Quadro K620",
+        "load_ms": 21.475,
+        "p95_ms": 4.72,
+        "primitives": 94142.88,
+        "vram": 13643787
+      }
+    ],
+    "shared_node_zip": 38726120,
+    "node_bytes": 93944648,
+    "generation": [
+      {
+        "wall_ms": 2745.3106999964803,
+        "peak_ram": 79966208
+      },
+      {
+        "wall_ms": 991.9282999981078,
+        "peak_ram": 80793600
+      },
+      {
+        "wall_ms": 1039.9898999967263,
+        "peak_ram": 80240640
+      }
+    ],
+    "glb_bytes": 523068,
+    "payload_bytes": 13026,
+    "pck_bytes": 6080,
+    "exe_bytes": 109268480,
+    "zip_bytes": 73825884,
+    "installed_bytes": 205342901,
+    "triangles": 14328
+  }
+}

@@ -1,0 +1,5 @@
+work/
+*.uid
+!Blender.png
+!Forma.png
+!Procedural.png
