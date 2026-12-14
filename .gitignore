@@ -1,0 +1,7 @@
+.godot/
+*.log
+*.csv
+cache/
+*.png
+!media/*.png
+!comparison.csv

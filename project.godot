@@ -1,0 +1,11 @@
+config_version=5
+[application]
+config/name="Arcade Foundry"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=1152
+window/size/viewport_height=648
+window/stretch/mode="viewport"
+window/vsync/vsync_mode=0
+[rendering]
+renderer/rendering_method="gl_compatibility"
